@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="index.css">
+    <title>portfolio</title>
+</head>
+
+<body>
+    <header>
+        <h1>PORTFOLIO</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#about">About me</a>
+            <a href="#skills">Skills</a>
+            <a href="#works">Works</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <p>フロントエンドエンジニアを目指して学習中。
+            HTML/CSS/JavaScriptを使用して、
+            webサイトを制作しています。
+        </p>
+        <h2 id="about">About me</h2>
+        <p>
+            前職では小学校教員として働いており、人に分かりやすく伝える力や、相手の立場に立って考える力を培ってきました。<br>
+            現在はポートフォリオ制作を中心に、実践的なスキルを磨いています。<br>
+            今後は実務経験を積みながら、ユーザーにとって心地よい体験を提供できるフロントエンドエンジニアを目指しています。</p>
+
+        <h2 id="skills">Skills</h2>
+        <div class="skills">
+            <div>
+                <h3>HTML / CSS</h3>
+                <ul>
+                    <li>レスポンシブ対応（PC / スマホ）</li>
+                    <li>Flexbox / Gridを用いたレイアウト構築</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>JavaScript</h3>
+                <ul>
+                    <li>DOM操作</li>
+                    <li>イベント処理</li>
+                    <li>ローカルストレージを使ったデータ保存</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Git / GitHub</h3>
+                <ul>
+                    <li>ポートフォリオの管理</li>
+                    <li>ソースコードの公開</li>
+                </ul>
+            </div>
+        </div>
+
+        <h2 id="works">Works</h2>
+        <div class="cart">
+            <img src="images/screenshot-cart1.png" class="cart-img" alt="cart-img">
+            <img src="images/screenshot-cart-responsive.png" class="cart-img2" alt="cart-img2">
+            <div class="cart-detail">
+                <h3 class="title">①ECサイト</h3>
+                <p class="text">既存のデザインを参考に制作したECサイト風のWebアプリです。
+                    レイアウトやUIを再現しつつ、HTML・CSS・JavaScriptを用いて一から実装しました。
+                    商品一覧の表示、カートへの追加・削除、合計金額の自動計算などの機能を実装し、基本的なECサイトの動作を再現しています。
+                    また、レスポンシブ対応を行い、スマートフォンでも快適に利用できるよう工夫しました。
+                    デザインの再現だけでなく、JavaScriptによるDOM操作を通して、ユーザー操作に応じた動的な処理の理解を深めました。</p>
+                <h3 class="link">リンク</h3>
+                <a href="https://kii993.github.io/product-list-with-cart/" target="_blank" class="url">
+                    https://kii993.github.io/product-list-with-cart/</a>
+            </div>
+        </div>
+
+        <div class="todo">
+            <img src="images/screenshot-todo.png" class="todo-img" alt="todo-img">
+            <img src="images/screenshot-weather-responsive-dark.png" class="todo-img-dark2" alt="todo-img2">
+            <div class="todo-info">
+                <h3 class="title">②TO DOリスト</h3>
+                <p class="text">既存のデザインを参考に制作したToDoリストアプリです。
+                    タスクの追加・削除・完了の切り替えができるようにし、ユーザーの操作に応じて画面が変わるようにしました。
+                    JavaScriptを使って、タスクを追加したり削除したりするたびに、画面の内容を書き換える処理を行っています。
+                    また、「All / Active / Completed」のフィルター機能を実装し、タスクの状態に応じて表示を切り替えられるようにしました。
+                </p>
+                <h3 class="link">リンク</h3>
+                <a href="https://kii993.github.io/todo-app-main/" target="_blank"
+                    class="url">https://kii993.github.io/todo-app-main/</a>
+            </div>
+        </div>
+
+        <div class="weather">
+            <img src="images/screenshot-weather.png" class="weather-img" alt="weather-img">
+            <img src="images/screenshot-weather-responsive.png" class="weather-img2" alt="weather-img2">
+            <div class="weather-info">
+                <h3 class="title">③天気アプリ</h3>
+                <p class="text">既存のデザインを参考にした天気アプリです。
+                    都市名を入力すると、現在の天気や気温を表示するWebアプリです。
+                    外部APIを利用し、リアルタイムの天気情報を取得できるようにしました。
+                    JavaScriptのfetchを使ってデータを取得し、その内容をもとに画面の表示を更新しています。
+                    入力した都市名に応じて表示内容が変わるようにし、シンプルで分かりやすく操作できるように工夫しました。
+                </p>
+                <h3 class="link">リンク</h3>
+                <a href="https://kii993.github.io/weather-app-main/" target="_blank" class="url">
+                    https://kii993.github.io/weather-app-main/</a>
+            </div>
+        </div>
+        <h2 id="contact">Contact</h2>
+        <h3>GitHub
+            https://github.com/〇〇
+
+            Email
+            〇〇@example.com</h3>
+    </main>
+</body>
